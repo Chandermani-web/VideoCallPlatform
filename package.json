@@ -1,0 +1,22 @@
+{
+  "name": "videocallingsystem",
+  "version": "1.0.0",
+  "description": "description: Video Calling Platform using WebRTC and Socket.io",
+  "main": "index.js",
+  "scripts": {
+    "client-build": "cd client && npm install && npm run build",
+    "server-build": "cd server && npm install",
+    "deploy": "npm run server-build && npm run client-build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chandermani-web/VideoCallPlatform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Chandermani-web/VideoCallPlatform/issues"
+  },
+  "homepage": "https://github.com/Chandermani-web/VideoCallPlatform#readme"
+}
